@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to bottom, #fbeaea, #f5e6dc);
+    color: #5a4a4a;
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+h1, h2 {
+    font-family: 'Pacifico', cursive;
+}
+
+/* Landing */
+.landing {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.heart {
+    font-size: 40px;
+    animation: float 2s infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* Image */
+.memory img {
+    width: 80%;
+    max-width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: transform 0.5s;
+}
+
+.memory img:hover {
+    transform: scale(1.05);
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    width: 250px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Reasons */
+.reasons {
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+    padding: 10px;
+}
+
+.reason {
+    min-width: 200px;
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Button */
+button {
+    background: #ff9aa2;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 20px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff7f89;
+}
+
+/* Surprise */
+#surprise {
+    display: none;
+    font-size: 24px;
+    margin-top: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Landing -->
+<section class="landing">
+    <h1>Happy Birthday Kuchupuchu ❤️</h1>
+    <p>You make my world brighter every day</p>
+    <div class="heart">💖</div>
+</section>
+
+<!-- Memory -->
+<section class="memory">
+    <h2>Our Memory 🤍</h2>
+    <img src="Screenshot_20260405_155653_Gallery.jpg" alt="Us">
+    <p>One of my favorite moments with you 🤍</p>
+</section>
+
+<!-- Love Notes -->
+<section>
+    <h2>Love Notes 💌</h2>
+    <div class="cards">
+        <div class="card">You are my safe place and my favorite person.</div>
+        <div class="card">Every moment with you feels like home.</div>
+        <div class="card">I didn’t just find a boyfriend, I found my peace but you lost urs :p.</div>
+        <div class="card">You make even the ordinary days feel magical.</div>
+        <div class="card">I’m so lucky to have you in my life 💕</div>
+    </div>
+</section>
+
+<!-- Reasons -->
+<section>
+    <h2>Reasons I Love You 🥹</h2>
+    <div class="reasons">
+        <div class="reason">Your smile</div>
+        <div class="reason">The way you care for me</div>
+        <div class="reason">Your nakhre</div>
+        <div class="reason">How you sleep like a baby</div>
+        <div class="reason">Everything about you, honestly 🥹</div>
+    </div>
+</section>
+
+<!-- Message -->
+<section>
+    <h2>For You ❤️</h2>
+    <p>
+        Happy Birthday baby ❤️ <br><br>
+        I hope this year brings you everything you dream of. <br>
+        Thank you for being you, for loving me, and for making my life so beautiful. <br>
+        I love you more than words can ever explain.
+    </p>
+</section>
+
+<!-- Ending -->
+<section>
+    <h2>Forever yours ❤️</h2>
+    <button onclick="showSurprise()">Click for a surprise</button>
+    <div id="surprise">I LOVE YOU SO MUCH 💖</div>
+</section>
+
+<!-- Music -->
+button onclick="playMusic()">Play Music 🎶</button>
+
+<audio id="bgMusic" loop>
+    <source src="sunflower.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic() {
+    document.getElementById("bgMusic").play();
+}
+</script>
+
+<script>
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+}
+</script>
+
+<body onclick="playMusic()">
+</html>
